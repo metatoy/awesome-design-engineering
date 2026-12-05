@@ -6,7 +6,7 @@ Design engineers design in code and build what they design. This list is about t
 
 **The test for an entry:** does it help move a design decision into code, or check that the decision survived?
 
-**What this list is not.** It is not a catalog of design systems or component libraries, a directory of people and portfolios, an inspiration gallery, or a guide to creative coding. Good lists for those already exist, and they are linked under [Related lists](#related-lists).
+**What this list is not.** It is not a catalog of design systems or component libraries, a directory of people and portfolios, an inspiration gallery, or a guide to creative coding. Good lists for those already exist, and they are linked at the end, under Related lists.
 
 ## Contents
 
@@ -143,9 +143,7 @@ How changes get proposed, decided, released and enforced.
 
 ## Monthly roundup
 
-Each month, a short list of the best new articles that fit the scope above.
-
-- [Roundups](roundups/) - Every issue, and how to suggest an article.
+Each month, a short list of the best new articles that fit the scope above. Every issue, and how to suggest an article, is in [the roundups folder](roundups/).
 
 ## Related lists
 
