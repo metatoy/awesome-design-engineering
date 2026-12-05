@@ -11,7 +11,7 @@ Each month, a short list of the best new articles, talks and release notes that 
 
 ## Suggest an article
 
-Open an issue with the link, the publication date and one sentence on why it matters. See the [contribution guidelines](../contributing.md).
+Open an issue with the link, the publication date and one sentence on why it matters. See the [contribution guidelines](https://github.com/metatoy/awesome-design-engineering/blob/main/contributing.md).
 
 ## Issues
 

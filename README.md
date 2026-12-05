@@ -158,4 +158,4 @@ Subjects this list leaves to others.
 
 ## Contributing
 
-Suggestions are welcome. Please read the [contribution guidelines](contributing.md) first; they explain the scope.
+Suggestions are welcome. Please read the [contribution guidelines](https://github.com/metatoy/awesome-design-engineering/blob/main/contributing.md) first; they explain the scope.
