@@ -1,149 +1,163 @@
-# Awesome Design Engineering
+# Awesome Design Engineering [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-A curated list of resources for design engineers: the people who design in code and build what they design.
+> The work between a design file and a shipped interface: turning design decisions into code, and keeping them true.
 
-Design engineering sits between design and front-end development. It is the craft of interfaces that feel right: motion, interaction, components, type, color and the systems that hold them together. This list collects the tools, libraries and writing that help.
+Design engineers design in code and build what they design. This list is about that bridge: how a decision made in a design tool reaches the product, and how you check that it survived.
 
-Maintained by [Metatoy](https://metatoy.com). Suggestions are welcome; see [Contributing](#contributing).
+**The test for an entry:** does it help move a design decision into code, or check that the decision survived?
+
+**What this list is not.** It is not a catalog of design systems or component libraries, a directory of people and portfolios, an inspiration gallery, or a guide to creative coding. Good lists for those already exist, and they are linked under [Related lists](#related-lists).
 
 ## Contents
 
-- [What design engineering is](#what-design-engineering-is)
-- [Learn](#learn)
-- [Component primitives](#component-primitives)
-- [Motion](#motion)
-- [Design tokens and styling](#design-tokens-and-styling)
+- [The role and practice](#the-role-and-practice)
+- [Design tokens and theming](#design-tokens-and-theming)
+- [Figma to code](#figma-to-code)
 - [Color](#color)
 - [Typography](#typography)
-- [Figma and handoff](#figma-and-handoff)
-- [3D and creative coding](#3d-and-creative-coding)
+- [Motion and interaction](#motion-and-interaction)
 - [Prototyping](#prototyping)
 - [Accessibility](#accessibility)
-- [Component development and testing](#component-development-and-testing)
-- [Inspiration](#inspiration)
-- [Communities and lists](#communities-and-lists)
-- [Contributing](#contributing)
+- [Visual quality](#visual-quality)
+- [Component contracts](#component-contracts)
+- [AI enablement](#ai-enablement)
+- [Adoption tracking](#adoption-tracking)
+- [Governance](#governance)
+- [Monthly roundup](#monthly-roundup)
+- [Related lists](#related-lists)
 
-## What design engineering is
+## The role and practice
 
-- [Design Engineering at Vercel](https://vercel.com/blog/design-engineering-at-vercel): How one team defines the role and runs it day to day.
-- [Invisible Details of Interaction Design](https://rauno.me/craft/interaction-design): Why some interfaces feel right, taken apart one gesture at a time.
-- [Design Engineering Handbook](https://designbetter.com/books/design-engineering-handbook): A free book on how design and engineering teams work together.
+What the job is and how teams run it.
 
-## Learn
+- [Design Engineering at Vercel](https://vercel.com/blog/design-engineering-at-vercel) - How one team defines the role and runs it day to day.
+- [Design Engineering Handbook](https://designbetter.com/books/design-engineering-handbook) - A free book on how design and engineering teams work together.
 
-- [animations.dev](https://animations.dev): A course on web animation and the reasoning behind each choice.
-- [Josh W. Comeau's blog](https://www.joshwcomeau.com): Interactive articles on CSS, React and animation.
-- [The Book of Shaders](https://thebookofshaders.com): A gentle, step-by-step guide to fragment shaders.
-- [The Nature of Code](https://natureofcode.com): Simulating natural systems in code: forces, particles, flocking.
-- [web.dev Learn CSS](https://web.dev/learn/css): A complete, free CSS course from the Chrome team.
-- [Refactoring UI](https://www.refactoringui.com): Practical visual design advice written for developers.
-- [Laws of UX](https://lawsofux.com): The psychology behind interface decisions, one principle per page.
+## Design tokens and theming
 
-## Component primitives
+How color, type and spacing decisions travel from design to code.
 
-- [Radix Primitives](https://www.radix-ui.com/primitives): Unstyled, accessible React components to build a design system on.
-- [React Aria](https://react-spectrum.adobe.com/react-aria/): Adobe's hooks and components for accessible interactions.
-- [Base UI](https://base-ui.com): Unstyled React components from the Radix, Floating UI and Material UI teams.
-- [Ark UI](https://ark-ui.com): Headless components for React, Vue, Solid and Svelte, built on state machines.
-- [Headless UI](https://headlessui.com): Unstyled, accessible components from the Tailwind CSS team.
-- [shadcn/ui](https://ui.shadcn.com): Components you copy into your project and own.
-- [Floating UI](https://floating-ui.com): Positioning for tooltips, popovers and menus.
+- [Design Tokens Format](https://www.designtokens.org) - The W3C community group's standard file format for design tokens.
+- [Style Dictionary](https://styledictionary.com) - Turn one set of tokens into code for every platform.
+- [Tokens Studio](https://tokens.studio) - Manage design tokens in Figma and sync them to code.
+- [Open Props](https://open-props.style) - Ready-made CSS custom properties, useful as a starting token set.
 
-## Motion
+## Figma to code
 
-- [Motion](https://motion.dev): Animation library for React, JavaScript and Vue (formerly Framer Motion).
-- [GSAP](https://gsap.com): A long-standing, high-performance JavaScript animation platform.
-- [Rive](https://rive.app): Interactive animations and state machines that run in apps and on the web.
-- [Lottie](https://airbnb.io/lottie/): Render After Effects animations natively on web and mobile.
-- [Theatre.js](https://www.theatrejs.com): Animate in the browser with a visual timeline editor.
-- [View Transitions API](https://developer.mozilla.org/en-US/docs/Web/API/View_Transition_API): Native animated transitions between page states.
+Getting what is in the design file into the codebase.
 
-## Design tokens and styling
-
-- [Design Tokens Format (W3C community group)](https://www.designtokens.org): The emerging standard file format for design tokens.
-- [Style Dictionary](https://styledictionary.com): Turn one set of tokens into code for every platform.
-- [Tokens Studio](https://tokens.studio): Manage design tokens in Figma and sync them to code.
-- [Tailwind CSS](https://tailwindcss.com): Utility-first CSS framework.
-- [Panda CSS](https://panda-css.com): Build-time CSS-in-JS with tokens and recipes.
-- [vanilla-extract](https://vanilla-extract.style): Type-safe styles in TypeScript, compiled to static CSS.
-- [Open Props](https://open-props.style): Ready-made CSS custom properties for consistent design.
+- [Figma Dev Mode](https://www.figma.com/dev-mode/) - Inspect designs and read their values, variables and code.
+- [Figma Plugin API](https://www.figma.com/plugin-docs/) - Build plugins that read and change Figma files.
 
 ## Color
 
-- [Radix Colors](https://www.radix-ui.com/colors): Accessible color scales with light and dark variants.
-- [OKLCH Color Picker](https://oklch.com): Pick and convert colors in the OKLCH space.
-- [Huetone](https://huetone.ardov.me): Build accessible color palettes with predictable contrast.
-- [Leonardo](https://leonardocolor.io): Adobe's tool for contrast-based color generation.
+Building color that holds up in code.
+
+- [Radix Colors](https://www.radix-ui.com/colors) - Accessible color scales with light and dark variants.
+- [OKLCH Color Picker](https://oklch.com) - Pick and convert colors in the OKLCH space.
+- [Huetone](https://huetone.ardov.me) - Build accessible color palettes with predictable contrast.
+- [Leonardo](https://leonardocolor.io) - Generate colors from target contrast ratios.
 
 ## Typography
 
-- [Utopia](https://utopia.fyi): Fluid type and space scales that grow with the viewport.
-- [Practical Typography](https://practicaltypography.com): Butterick's guide to typography, free online.
-- [Google Fonts Knowledge](https://fonts.google.com/knowledge): Short lessons on choosing and using type.
-- [Wakamai Fondue](https://wakamaifondue.com): See what a font file can do: features, variable axes, characters.
+Type as it is built, not as it is chosen.
 
-## Figma and handoff
+- [Utopia](https://utopia.fyi) - Fluid type and space scales that grow with the viewport.
+- [Wakamai Fondue](https://wakamaifondue.com) - See what a font file can do: features, variable axes and characters.
 
-- [Figma Dev Mode](https://www.figma.com/dev-mode/): Inspect designs and get code from Figma.
-- [Figma Code Connect](https://www.figma.com/code-connect-docs/): Show your real component code in Figma's Dev Mode.
-- [Figma Plugin API](https://www.figma.com/plugin-docs/): Build plugins that read and change Figma files.
+## Motion and interaction
 
-## 3D and creative coding
+Why an interface feels right, and the tools to build it.
 
-- [three.js](https://threejs.org): The standard 3D library for the web.
-- [React Three Fiber](https://r3f.docs.pmnd.rs): A React renderer for three.js.
-- [p5.js](https://p5js.org): A friendly library for creative coding in the browser.
-- [Shadertoy](https://www.shadertoy.com): Write and share shaders in the browser.
-- [Spline](https://spline.design): Design interactive 3D scenes for the web.
+- [Invisible Details of Interaction Design](https://rauno.me/craft/interaction-design) - Why some interfaces feel right, taken apart one gesture at a time.
+- [animations.dev](https://animations.dev) - A paid course on web animation and the reasoning behind each choice.
+- [Motion](https://motion.dev) - Animation library for React, JavaScript and Vue.
+- [GSAP](https://gsap.com) - A long-standing, high-performance JavaScript animation platform.
+- [Theatre.js](https://www.theatrejs.com) - Animate in the browser with a visual timeline editor.
+- [Lottie](https://airbnb.io/lottie/) - Render After Effects animations natively on web and mobile.
+- [View Transitions API](https://developer.mozilla.org/en-US/docs/Web/API/View_Transition_API) - Native animated transitions between page states.
+- [prefers-reduced-motion](https://developer.mozilla.org/en-US/docs/Web/CSS/@media/prefers-reduced-motion) - The media query for people who ask for less motion.
 
 ## Prototyping
 
-- [Framer](https://www.framer.com): Design and publish interactive sites.
-- [Origami Studio](https://origami.design): Meta's tool for interactive, native-feeling prototypes.
-- [ProtoPie](https://www.protopie.io): High-fidelity prototypes with sensors and variables.
+Trying an interaction before building it for real.
+
+- [Framer](https://www.framer.com) - Design and publish interactive sites.
+- [Origami Studio](https://origami.design) - Build interactive, native-feeling prototypes.
+- [ProtoPie](https://www.protopie.io) - High-fidelity prototypes with sensors and variables.
 
 ## Accessibility
 
-- [WAI-ARIA Authoring Practices Guide](https://www.w3.org/WAI/ARIA/apg/): Patterns for accessible widgets, with keyboard behavior.
-- [WCAG 2.2 Quick Reference](https://www.w3.org/WAI/WCAG22/quickref/): The accessibility success criteria, filterable.
-- [axe DevTools](https://www.deque.com/axe/devtools/): Automated accessibility checks in the browser.
-- [Inclusive Components](https://inclusive-components.design): How to build common components so everyone can use them.
+Making interactions work for everyone.
 
-## Component development and testing
+- [ARIA Authoring Practices Guide](https://www.w3.org/WAI/ARIA/apg/) - Patterns for accessible widgets, with their keyboard behavior.
+- [Inclusive Components](https://inclusive-components.design) - How to build common components so everyone can use them.
+- [axe DevTools](https://www.deque.com/axe/devtools/) - Automated accessibility checks in the browser.
 
-- [Storybook](https://storybook.js.org): Build and document components in isolation.
-- [Chromatic](https://www.chromatic.com): Visual regression testing for Storybook.
-- [Playwright](https://playwright.dev): Browser testing, including screenshot comparisons.
-- [Ladle](https://ladle.dev): A fast, lightweight alternative to Storybook.
+## Visual quality
 
-## Inspiration
+Checking that what shipped matches what was designed.
 
-- [Mobbin](https://mobbin.com): A library of real app screens and flows.
-- [Godly](https://godly.website): A gallery of well-crafted websites.
-- [Component Gallery](https://component.gallery): Components from real design systems, side by side.
-- [Design Systems Surf](https://designsystems.surf): Design systems and their components, collected.
-- [Codrops](https://tympanus.net/codrops/): Tutorials and experiments in creative front end.
+- [Storybook](https://storybook.js.org) - Build and review components in isolation.
+- [Chromatic](https://www.chromatic.com) - Visual regression testing for Storybook.
+- [Playwright](https://playwright.dev) - Browser testing, including screenshot comparisons.
+- [Ladle](https://ladle.dev) - A fast, lightweight alternative to Storybook.
 
-## Communities and lists
+## Component contracts
 
-- [DesEngs](https://desengs.com): Resources, portfolios and jobs for design engineers.
-- [Awesome Design Systems](https://github.com/alexpate/awesome-design-systems): Design systems from companies around the world.
-- [Awesome Design Systems (resources)](https://github.com/klaufel/awesome-design-systems): Tools, articles and books about building design systems.
+Machine-readable descriptions of a component, shared by design and code.
+
+- [Figma Code Connect](https://www.figma.com/code-connect-docs/) - Map Figma components to the code that implements them.
+- [Component Story Format](https://storybook.js.org/docs/api/csf) - Describe a component's states as plain modules that tools can read.
+- [Custom Elements Manifest](https://custom-elements-manifest.open-wc.org/) - A JSON description of a web component's API, generated from its source.
+- [shadcn/ui registry](https://ui.shadcn.com/docs/registry) - A schema for publishing components so tools and agents can install them.
+
+## AI enablement
+
+Making a design system usable by coding agents.
+
+- [llms.txt](https://llmstxt.org) - A proposed file that gives language models a short, readable index of your docs.
+- [Cloudscape LLMs.txt files](https://cloudscape.design/gen-ai/ai-tools/llms-txt-files/) - A working example of a design system publishing its docs and component APIs for agents.
+- [Model Context Protocol](https://modelcontextprotocol.io) - The open protocol for giving coding agents access to tools and context.
+- [shadcn/ui MCP server](https://ui.shadcn.com/docs/mcp) - Lets agents browse and install components from a registry.
+- [Agents, Meet the Figma Canvas](https://www.figma.com/blog/the-figma-canvas-is-now-open-to-agents/) - Figma on letting agents write to the canvas, guided by a team's own conventions.
+- [How Coinbase Used Code Connect to Guide Agents](https://www.figma.com/blog/how-coinbase-used-code-connect-to-shrink-token-costs/) - A vendor-published test of whether component mappings make agents cheaper.
+
+## Adoption tracking
+
+Measuring whether the system is used in real code and real files.
+
+- [Omlet](https://omlet.dev) - Component analytics that show which components are used where.
+- [react-scanner](https://github.com/moroshko/react-scanner) - Extract component and prop usage from React code.
+- [Figma library analytics](https://help.figma.com/hc/en-us/articles/360039238353) - See how often a library's components, styles and variables are used in design files.
+- [Design System Adoption Tracker](https://engineering.brevo.com/how-to-track-design-system-adoption/) - How one team scans every repo and charts the results.
+
+## Governance
+
+How changes get proposed, decided, released and enforced.
+
+- [GOV.UK Design System contribution criteria](https://design-system.service.gov.uk/community/contribution-criteria/) - A public example of the bar a new component has to clear.
+- [Design System Governance](https://www.figma.com/resource-library/design-system-governance/) - Who approves changes, and what standards apply.
+- [Where to Lint Design Tokens](https://www.alwaystwisted.com/articles/where-to-lint-design-tokens) - Where in the workflow to check tokens, and who owns each check.
+- [Changesets](https://github.com/changesets/changesets) - Versioning and changelogs, so every change is recorded and released on purpose.
+
+## Monthly roundup
+
+Each month, a short list of the best new articles that fit the scope above.
+
+- [Roundups](roundups/) - Every issue, and how to suggest an article.
+
+## Related lists
+
+Subjects this list leaves to others.
+
+- [Awesome Design Systems](https://github.com/alexpate/awesome-design-systems) - Design systems from companies around the world.
+- [Awesome Design Systems (resources)](https://github.com/klaufel/awesome-design-systems) - Tools, articles and books about building a design system, including agent tooling.
+- [DesEngs](https://desengs.com) - People, portfolios and jobs for design engineers.
+- [Awesome Creative Coding](https://github.com/terkelg/awesome-creative-coding) - Generative art, shaders and creative coding.
+- [Awesome Web Animation](https://github.com/sergey-pimenov/awesome-web-animation) - Animation libraries and examples.
+- [Awesome Accessibility](https://github.com/brunopulis/awesome-a11y) - General web accessibility references.
 
 ## Contributing
 
-Suggestions are welcome. Open a pull request that adds one entry, or an issue with a link.
-
-- Put the entry in the section where a design engineer would look for it.
-- Use the format `- [Name](link): One sentence on what it is and why it's useful.`
-- Prefer free or open resources, and things you have used yourself.
-- One entry per pull request, please.
-
-Entries are checked for a working link and a clear description. Anything paid says so.
-
-## License
-
-[![CC0](https://licensebuttons.net/p/zero/1.0/88x31.png)](https://creativecommons.org/publicdomain/zero/1.0/)
-
-To the extent possible under law, Metatoy LLC has waived all copyright and related rights to this list. See [LICENSE](LICENSE).
+Suggestions are welcome. Please read the [contribution guidelines](contributing.md) first; they explain the scope.

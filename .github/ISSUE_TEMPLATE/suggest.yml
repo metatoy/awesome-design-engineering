@@ -1,0 +1,37 @@
+name: Suggest a resource or a roundup article
+description: Propose a link for the list or for this month's roundup.
+labels: ["suggestion"]
+body:
+  - type: input
+    id: link
+    attributes:
+      label: Link
+      description: The primary source (the project's own site or the author's own post).
+    validations:
+      required: true
+  - type: dropdown
+    id: where
+    attributes:
+      label: Where does it go?
+      options:
+        - A section of the list
+        - The monthly roundup
+    validations:
+      required: true
+  - type: input
+    id: date
+    attributes:
+      label: Publication date (roundup articles only)
+  - type: textarea
+    id: why
+    attributes:
+      label: Why does it belong here?
+      description: One or two sentences. The scope test - does it help move a design decision into code, or check that the decision survived?
+    validations:
+      required: true
+  - type: checkboxes
+    id: own
+    attributes:
+      label: Disclosure
+      options:
+        - label: This is my own work.
