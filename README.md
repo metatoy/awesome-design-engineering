@@ -120,6 +120,7 @@ Making a design system usable by coding agents.
 - [Cloudscape LLMs.txt files](https://cloudscape.design/gen-ai/ai-tools/llms-txt-files/) - A working example of a design system publishing its docs and component APIs for agents.
 - [Model Context Protocol](https://modelcontextprotocol.io) - The open protocol for giving coding agents access to tools and context.
 - [shadcn/ui MCP server](https://ui.shadcn.com/docs/mcp) - Lets agents browse and install components from a registry.
+- [Kite (kite.new)](https://kite.new) - Design canvas whose hosted MCP server lets coding agents draw editable layers in the same file the team designs in. Free tier, paid plans available.
 - [Agents, Meet the Figma Canvas](https://www.figma.com/blog/the-figma-canvas-is-now-open-to-agents/) - Figma on letting agents write to the canvas, guided by a team's own conventions.
 - [How Coinbase Used Code Connect to Guide Agents](https://www.figma.com/blog/how-coinbase-used-code-connect-to-shrink-token-costs/) - A vendor-published test of whether component mappings make agents cheaper.
 
