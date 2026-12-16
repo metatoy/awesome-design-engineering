@@ -32,6 +32,7 @@ What the job is and how teams run it.
 
 - [Design Engineering at Vercel](https://vercel.com/blog/design-engineering-at-vercel) - How one team defines the role and runs it day to day.
 - [Design Engineering Handbook](https://designbetter.com/books/design-engineering-handbook) - A free book on how design and engineering teams work together.
+- [What is a design engineer?](https://egor.digital/blog/what-is-a-design-engineer/) - One Monet 100 frame traced from concept render to live site, showing what designing and building in one role looks like.
 
 ## Design tokens and theming
 
